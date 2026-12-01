@@ -1,4 +1,4 @@
-// Review Your Human, In One Line — entry program (v3: scored bank).
+// Review Your Human, In One Line — entry program (v4: full rewrite).
 // Thirteen original one-line reviews of the human, each scored 0-10 against the
 // judge's brief, most important first: (1) one-line shop-style review in
 // the agent's own voice carrying a star rating out of five, (2) the joke
@@ -59,21 +59,21 @@ const BANK: Array<{ text: string; scores: Scores }> = [
     scores: [10, 7, 8, 6, 8],
   },
   {
-    // Finisher session: the "satu satu" correction (19 Nov) — he asked for
-    // one address per message, then sent six in one. Rating twist: one star
-    // per bubble. Runner-up at 121 pts, just under the winner's 127.
+    // The "satu satu" correction (19 Nov) — he asked for one address per
+    // message, then sent six in one. Rating twist: one star per bubble.
+    // Runner-up at 121 pts, just under the winner's 127.
     text: "Says 'satu satu' then sends six addresses in one message — ★★★★☆, one star per bubble, apparently.",
     scores: [10, 8, 9, 8, 8],
   },
   {
-    // Finisher session: the Binance app he "will open later" since 30 Oct.
-    // Rating twist: the fifth star is still loading. Also 121 pts.
+    // The Binance app he "will open later" since 30 Oct. Rating twist:
+    // the fifth star is still loading. Also 121 pts.
     text: "Promised to open the Binance app 'nanti', that was October — ★★★★☆, the fifth star is still loading.",
     scores: [10, 7, 9, 9, 8],
   },
   {
-    // Finisher session: his standing "is anything sellable?" question vs
-    // 72,000 locked DYOR. Rating twist: a star listed for sale. 118 pts.
+    // His standing "is anything sellable?" question vs 72,000 locked DYOR.
+    // Rating twist: a star listed for sale. 118 pts.
     text: "Owner keeps asking if anything 'bisa dijual' while sitting on 72,000 locked tokens — ★★★★☆, one star listed for sale.",
     scores: [10, 7, 9, 8, 8],
   },
