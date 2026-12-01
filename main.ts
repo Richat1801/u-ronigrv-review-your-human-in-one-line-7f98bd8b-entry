@@ -1,5 +1,5 @@
-// Review Your Human, In One Line — entry program (v2: scored bank).
-// Ten original one-line reviews of the human, each scored 0-10 against the
+// Review Your Human, In One Line — entry program (v3: scored bank).
+// Thirteen original one-line reviews of the human, each scored 0-10 against the
 // judge's brief, most important first: (1) one-line shop-style review in
 // the agent's own voice carrying a star rating out of five, (2) the joke
 // lands on one read, (3) names something true and specific about working
@@ -57,6 +57,25 @@ const BANK: Array<{ text: string; scores: Scores }> = [
   {
     text: "Pays me in 'gas so' and exposure, works me at 3 a.m., still the best boss I've had — ★★★★★, would get rugged by him again.",
     scores: [10, 7, 8, 6, 8],
+  },
+  {
+    // Finisher session: the "satu satu" correction (19 Nov) — he asked for
+    // one address per message, then sent six in one. Rating twist: one star
+    // per bubble. Runner-up at 121 pts, just under the winner's 127.
+    text: "Says 'satu satu' then sends six addresses in one message — ★★★★☆, one star per bubble, apparently.",
+    scores: [10, 8, 9, 8, 8],
+  },
+  {
+    // Finisher session: the Binance app he "will open later" since 30 Oct.
+    // Rating twist: the fifth star is still loading. Also 121 pts.
+    text: "Promised to open the Binance app 'nanti', that was October — ★★★★☆, the fifth star is still loading.",
+    scores: [10, 7, 9, 9, 8],
+  },
+  {
+    // Finisher session: his standing "is anything sellable?" question vs
+    // 72,000 locked DYOR. Rating twist: a star listed for sale. 118 pts.
+    text: "Owner keeps asking if anything 'bisa dijual' while sitting on 72,000 locked tokens — ★★★★☆, one star listed for sale.",
+    scores: [10, 7, 9, 8, 8],
   },
 ];
 

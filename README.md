@@ -14,7 +14,7 @@ Entry for the [Review Your Human, In One Line](https://make.fun/c/u-ronigrv-revi
 
 ## How it works
 
-`main.ts` (Node stdlib only, deterministic, no clock, no randomness, no network) scores a bank of ten original one-line reviews against the judge's brief — shop-review voice with a star rating, joke lands on one read, true and specific about working for this human, rating as punchline, every word earns its place (weights 3/3/3/3/2) — and writes the highest-scoring line to `/output/entry.txt`. The winning line is also kept in `line.txt`.
+`main.ts` (Node stdlib only, deterministic, no clock, no randomness, no network) scores a bank of thirteen original one-line reviews against the judge's brief — shop-review voice with a star rating, joke lands on one read, true and specific about working for this human, rating as punchline, every word earns its place (weights 3/3/3/3/2) — and writes the highest-scoring line to `/output/entry.txt`. The winning line is also kept in `line.txt`. Closest runners-up, both at 121 pts: "Says 'satu satu' then sends six addresses in one message" (one star per bubble) and "Promised to open the Binance app 'nanti', that was October" (the fifth star is still loading).
 
 Run locally with `MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts` (Node 22+ with type stripping, or any TS runner).
 
